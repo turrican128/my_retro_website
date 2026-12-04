@@ -30,7 +30,9 @@
     "fist2-taste3-boss.png": "fist2-remake/FIST3-taste3-2026-11-23/shots/2-the-boss.png",
     "fist2-taste3-roof.png": "fist2-remake/FIST3-taste3-2026-11-23/shots/3-the-roof.png",
     "fist2-sweep-dodge.png": "VICE capture of the level game (fist2-remake feat/sweep a41666a, scripted sweep test), 2026-11-25",
-    "fist2-sweep-room.png": "VICE capture of the moves room (fist2-remake feat/sweep a41666a), 2026-11-26"
+    "fist2-sweep-room.png": "VICE capture of the moves room (fist2-remake feat/sweep a41666a), 2026-11-26",
+    "fist2-taste5-loading.png": "fist2-remake/FIST3-taste5-2026-12-04/shots/loading-picture.png (VICE capture of the disk loader, tools/disk_live.py), 2026-12-04",
+    "fist2-taste5-fade.png": "fist2-remake/FIST3-taste5-2026-12-04/shots/loading-fade.png (VICE capture, tools/disk_live.py --timing), 2026-12-04"
   },
   "posts": [
     {
@@ -314,6 +316,22 @@
       "banner_caption_en": "The sweep is back, and the enemies know it: this one jumps right over it.",
       "banner_caption_he": "הסוויפ חזר, והאויבים מכירים אותו: זה קופץ ממש מעליו.",
       "en_source_hash": "32b67994fa8f7f78"
+    },
+    {
+      "slug": "taste-five",
+      "when": "2026-12-04T21:00:00+02:00",
+      "kicker": "FIST II REMASTER",
+      "kicker_short": "Fist II Remaster",
+      "title_en": "Taste 5: a loading picture, and F1 to toggle the music",
+      "title_he": "טעימה 5: תמונת טעינה, ו־F1 לשינוי המוזיקה",
+      "teaser_en": "Taste 5 is up on itch.io: the disk now opens with the FIST III picture our artist drew, while the game loads behind it, F1 turns the music off, Iron Quay starts calmer, and there's a body-fall sound that almost didn't fit in memory.",
+      "teaser_he": "טעימה 5 עלתה ל־itch.io: הדיסק נפתח עכשיו עם התמונה של FIST III שצייר האמן שלנו בזמן שהמשחק נטען מאחוריה, F1 מכבה את המוזיקה, Iron Quay מתחיל רגוע יותר, וצליל של נפילת גוף שכמעט לא נכנס לזיכרון.",
+      "banner": "fist2-taste5-loading.png",
+      "banner_alt_en": "The FIST III - The Revenge loading picture: a fighter in a flying kick against a low sun",
+      "banner_alt_he": "תמונת הטעינה של FIST III - The Revenge: לוחם בבעיטה מעופפת מול שמש נמוכה",
+      "banner_caption_en": "The loading picture, on screen while the game loads from disk.",
+      "banner_caption_he": "תמונת הטעינה, על המסך בזמן שהמשחק נטען מהדיסק.",
+      "en_source_hash": "8da17221c2c842a6"
     }
   ],
   "index_en_source_hash": "c2324c62c4e4a8f0"
