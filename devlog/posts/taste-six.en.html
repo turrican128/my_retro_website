@@ -1,0 +1,23 @@
+<p class="mt-6 text-base text-sky-100/95 leading-relaxed">Taste 6 is up, and the first stage got a makeover: Mythus redrew Iron Quay!! Also in it: a retouched loading picture, and the sound of a body hitting the floor is back.</p>
+<div class="mt-8 space-y-4 text-sm md:text-[15px] text-sky-100/85 leading-relaxed">
+<h2 class="text-lg text-cyan-100">{icon:map}A new Iron Quay</h2>
+<p>Mythus sent a new version of the first stage: windows with blinds, round drain covers on the street, a pavement with texture, and new shop signs. The layout stayed exactly the same, so the ladder, the roof and the enemies are all where they were.</p>
+<p>Getting it into the game took two rounds. In the first version the stage used 640 different characters, and a stage in our engine can hold only 216. It turned out that most of them were copies: when you draw a level tile by tile in CharPad, every tile keeps its own characters, and CharPad merges identical ones only when you import a picture. Behind the 640 there were only 193 really different characters. So now our level tool merges the copies by itself, and the artist can keep drawing the way he likes.</p>
+<p>The second round was about colour. Our engine gives each row of the screen one colour, and a few details on the shop signs were drawn in extra colours. Mythus fixed them, and what was left came down to two tiny spots. The stage fits, but only just: the memory for the stages now has about 90 bytes left.</p>
+</div>
+<figure class="mt-6">
+<div class="bg-black/70 rounded-xl border border-cyan-300/30 crt-frame p-2"><img src="{IMG}fist2-taste6-loading.png" alt="The FIST III loading picture: the fighter's high kick against the sun, with grey and white streaks beside it" class="w-full h-auto rounded-lg pixelated" loading="lazy"></div>
+<figcaption class="mt-2 text-xs text-cyan-200/60">The retouched loading picture: the streaks beside the sun are grey and white now.</figcaption>
+</figure>
+<div class="mt-8 space-y-4 text-sm md:text-[15px] text-sky-100/85 leading-relaxed">
+<h2 class="text-lg text-cyan-100">{icon:disk}A retouched loading picture</h2>
+<p>Mythus also touched up the loading picture: the streaks of cloud beside the sun used to be yellow and blended into it, and now they're grey and white. A small change that makes the sun stand out.</p>
+<h2 class="text-lg text-cyan-100 pt-2">{icon:bug}The fall is heard again</h2>
+<p>A while ago we fixed the way a fighter gets up after a knock-down: he plays his fall backwards. That fix had a side effect nobody noticed at first: the moment the body hits the floor is exactly the moment the get-up starts, and the fix skipped the sound too. So every knock-down was silent, yours and the enemies'. Now the thud is back, for you too.</p>
+</div>
+<div class="mt-8 space-y-4 text-sm md:text-[15px] text-sky-100/85 leading-relaxed">
+<h2 class="text-lg text-cyan-100">{icon:joystick}Download and play</h2>
+<p>Taste 6 is on the game's page on <a class="underline hover:text-pink-300" href="https://alexgoldblat.itch.io/fist-iii-the-revenge" target="_blank" rel="noopener noreferrer">itch.io</a>. The d64 disk has the loading picture and needs True Drive Emulation in VICE. The prg file is the same game in one file and works anywhere. Joystick in port 2, PAL machine, and F1 turns the music off and on.</p>
+<h2 class="text-lg text-cyan-100 pt-2">{icon:page}What's next</h2>
+<p>Mythus is working on the next two stages, Last Service and Cinder Yard. And with the stage memory almost full, loading each stage from disk only when you reach it is getting closer. Lots of work still to do!!</p>
+</div>
