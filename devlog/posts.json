@@ -32,7 +32,9 @@
     "fist2-sweep-dodge.png": "VICE capture of the level game (fist2-remake feat/sweep a41666a, scripted sweep test), 2026-11-25",
     "fist2-sweep-room.png": "VICE capture of the moves room (fist2-remake feat/sweep a41666a), 2026-11-26",
     "fist2-taste5-loading.png": "fist2-remake/FIST3-taste5-2026-12-04/shots/loading-picture.png (VICE capture of the disk loader, tools/disk_live.py), 2026-12-04",
-    "fist2-taste5-fade.png": "fist2-remake/FIST3-taste5-2026-12-04/shots/loading-fade.png (VICE capture, tools/disk_live.py --timing), 2026-12-04"
+    "fist2-taste5-fade.png": "fist2-remake/FIST3-taste5-2026-12-04/shots/loading-fade.png (VICE capture, tools/disk_live.py --timing), 2026-12-04",
+    "fist2-taste6-ironquay.png": "VICE capture of the level game (fist2-remake main 15c96d9, release build), 2026-12-08",
+    "fist2-taste6-loading.png": "VICE capture of Mythus's fist-III-titlescreen_v3 (1).prg viewer, 2026-12-06"
   },
   "posts": [
     {
@@ -332,6 +334,22 @@
       "banner_caption_en": "The loading picture, on screen while the game loads from disk.",
       "banner_caption_he": "תמונת הטעינה, על המסך בזמן שהמשחק נטען מהדיסק.",
       "en_source_hash": "8da17221c2c842a6"
+    },
+    {
+      "slug": "taste-six",
+      "when": "2026-12-08T21:00:00+02:00",
+      "draft": true,
+      "kicker": "FIST II REMASTER",
+      "kicker_short": "Fist II Remaster",
+      "title_en": "Taste 6: a new Iron Quay, and the fall is heard again",
+      "title_he": "טעימה 6: Iron Quay חדש, ושומעים שוב את הנפילה",
+      "teaser_en": "Taste 6 is up on itch.io: Mythus redrew Iron Quay, the 640 characters that turned out to be 193, a retouched loading picture, and the sound of a body hitting the floor is back.",
+      "teaser_he": "טעימה 6 עלתה ל־itch.io: Mythus צייר מחדש את Iron Quay, 640 התווים שהתבררו כ־193, תמונת טעינה מלוטשת, והצליל של גוף שפוגע ברצפה חזר.",
+      "banner": "fist2-taste6-ironquay.png",
+      "banner_alt_en": "The new Iron Quay: windows with blinds, round drain covers and a textured pavement, the fighter walking on the street",
+      "banner_alt_he": "Iron Quay החדש: חלונות עם תריסים, מכסי ביוב עגולים ומדרכה עם טקסטורה, הלוחם הולך ברחוב",
+      "banner_caption_en": "The new Iron Quay by Mythus, as it looks in the game.",
+      "banner_caption_he": "Iron Quay החדש של Mythus, כמו שהוא נראה במשחק."
     }
   ],
   "index_en_source_hash": "c2324c62c4e4a8f0"
