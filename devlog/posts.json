@@ -338,18 +338,18 @@
     {
       "slug": "taste-six",
       "when": "2026-12-08T21:00:00+02:00",
-      "draft": true,
       "kicker": "FIST II REMASTER",
       "kicker_short": "Fist II Remaster",
-      "title_en": "Taste 6: a new Iron Quay, and the fall is heard again",
-      "title_he": "טעימה 6: Iron Quay חדש, ושומעים שוב את הנפילה",
-      "teaser_en": "Taste 6 is up on itch.io: Mythus redrew Iron Quay, the 640 characters that turned out to be 193, a retouched loading picture, and the sound of a body hitting the floor is back.",
-      "teaser_he": "טעימה 6 עלתה ל־itch.io: Mythus צייר מחדש את Iron Quay, 640 התווים שהתבררו כ־193, תמונת טעינה מלוטשת, והצליל של גוף שפוגע ברצפה חזר.",
+      "title_en": "Taste 6!! A new Iron Quay, and you can hear the fall again",
+      "title_he": "טעימה 6!!  Iron Quay חדש, ושומעים שוב את הנפילה",
+      "teaser_en": "Taste 6 is up on itch.io: Mythus redrew the Iron Quay level, the loading screen got a polish, and the sound of a body hitting the floor is back.",
+      "teaser_he": "טעימה 6 עלתה ל־itch.io: Mythus צייר מחדש את  Iron Quay level , תמונת טעינה מלוטשת, והצליל של גוף שפוגע ברצפה חזר.",
       "banner": "fist2-taste6-ironquay.png",
-      "banner_alt_en": "The new Iron Quay: windows with blinds, round drain covers and a textured pavement, the fighter walking on the street",
+      "banner_alt_en": "The new Iron Quay: shuttered windows, round manhole covers and a textured pavement, with the fighter walking down the street",
       "banner_alt_he": "Iron Quay החדש: חלונות עם תריסים, מכסי ביוב עגולים ומדרכה עם טקסטורה, הלוחם הולך ברחוב",
-      "banner_caption_en": "The new Iron Quay by Mythus, as it looks in the game.",
-      "banner_caption_he": "Iron Quay החדש של Mythus, כמו שהוא נראה במשחק."
+      "banner_caption_en": "Mythus's new Iron Quay, as it looks in the game.",
+      "banner_caption_he": "Iron Quay החדש של Mythus, כמו שהוא נראה במשחק.",
+      "en_source_hash": "ab9425f3c4922b56"
     }
   ],
   "index_en_source_hash": "c2324c62c4e4a8f0"
