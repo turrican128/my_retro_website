@@ -350,6 +350,22 @@
       "banner_caption_en": "Mythus's new Iron Quay, as it looks in the game.",
       "banner_caption_he": "Iron Quay החדש של Mythus, כמו שהוא נראה במשחק.",
       "en_source_hash": "ab9425f3c4922b56"
+    },
+    {
+      "slug": "dog-on-the-street",
+      "when": "2026-12-20T21:00:00+02:00",
+      "draft": true,
+      "kicker": "FIST II REMASTER",
+      "kicker_short": "Fist II Remaster",
+      "title_en": "New art in every stage, and a dog on the street",
+      "title_he": "גרפיקה חדשה בכל השלבים, וכלב ברחוב",
+      "teaser_en": "No download this time, the testers play first. But Mythus redrew every stage, the stages now load from the disk, and a dog came to live on the street.",
+      "teaser_he": "הפעם בלי הורדה, הבודקים משחקים קודם. אבל Mythus צייר מחדש את כל השלבים, השלבים נטענים עכשיו מהדיסק, וכלב עבר לגור ברחוב.",
+      "banner": "fist3-dog-runs.png",
+      "banner_alt_en": "Mythus's black street dog running at the fighter on the Iron Quay street",
+      "banner_alt_he": "כלב הרחוב השחור של Mythus רץ לעבר הלוחם ברחוב של Iron Quay",
+      "banner_caption_en": "Here he comes. Step aside or hit him.",
+      "banner_caption_he": "הנה הוא בא. לזוז הצידה או להכות אותו."
     }
   ],
   "index_en_source_hash": "c2324c62c4e4a8f0"
