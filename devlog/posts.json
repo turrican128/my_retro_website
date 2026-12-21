@@ -34,7 +34,12 @@
     "fist2-taste5-loading.png": "fist2-remake/FIST3-taste5-2026-12-04/shots/loading-picture.png (VICE capture of the disk loader, tools/disk_live.py), 2026-12-04",
     "fist2-taste5-fade.png": "fist2-remake/FIST3-taste5-2026-12-04/shots/loading-fade.png (VICE capture, tools/disk_live.py --timing), 2026-12-04",
     "fist2-taste6-ironquay.png": "VICE capture of the level game (fist2-remake main 15c96d9, release build), 2026-12-08",
-    "fist2-taste6-loading.png": "VICE capture of Mythus's fist-III-titlescreen_v3 (1).prg viewer, 2026-12-06"
+    "fist2-taste6-loading.png": "VICE capture of Mythus's fist-III-titlescreen_v3 (1).prg viewer, 2026-12-06",
+    "fist2-dog-strike.png": "fist2-remake/out/dog/strike.png (VICE capture, tools/dog_live.py), 2026-12-20",
+    "fist2-items-heart.png": "fist2-remake/out/items/heart.png (VICE capture, tools/items_live.py, main a555c00), 2026-12-21",
+    "fist2-items-energy.png": "fist2-remake/out/items/energy.png (VICE capture, tools/items_live.py, main a555c00), 2026-12-21",
+    "fist2-last-service-v2.png": "fist2-remake/docs/itch/art/stages-2026-12-16/2-last-service-960x600.png, scaled to 384x240",
+    "fist2-cinder-yard-v3.png": "fist2-remake/docs/itch/art/stages-2026-12-16/3-cinder-yard-960x600.png, scaled to 384x240"
   },
   "posts": [
     {
@@ -350,6 +355,22 @@
       "banner_caption_en": "Mythus's new Iron Quay, as it looks in the game.",
       "banner_caption_he": "Iron Quay החדש של Mythus, כמו שהוא נראה במשחק.",
       "en_source_hash": "ab9425f3c4922b56"
+    },
+    {
+      "slug": "dog-on-the-street",
+      "when": "2026-12-21T22:00:00+02:00",
+      "kicker": "FIST II REMASTER",
+      "kicker_short": "Fist II Remaster",
+      "title_en": "",
+      "title_he": "כלב ברחוב, לבבות, ושלבים שנטענים מהדיסק!!",
+      "teaser_en": "",
+      "teaser_he": "Mythus צייר מחדש את Last Service ו־Cinder Yard, השלבים נטענים עכשיו מהדיסק, ברחוב רץ כלב, ויש לבבות ואנרגיה לאסוף. טעימה חדשה בדרך.",
+      "banner": "fist2-dog-strike.png",
+      "banner_alt_en": "",
+      "banner_alt_he": "הלוחם מכה כלב שרץ אליו ברחוב של Iron Quay",
+      "banner_caption_en": "",
+      "banner_caption_he": "כלב ברחוב: מכה בזמן, והוא עף אחורה.",
+      "draft": true
     }
   ],
   "index_en_source_hash": "c2324c62c4e4a8f0"
