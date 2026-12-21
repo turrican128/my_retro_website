@@ -361,16 +361,16 @@
       "when": "2026-12-21T22:00:00+02:00",
       "kicker": "FIST II REMASTER",
       "kicker_short": "Fist II Remaster",
-      "title_en": "",
-      "title_he": "כלב ברחוב, לבבות, ושלבים שנטענים מהדיסק!!",
-      "teaser_en": "",
+      "title_en": "A dog in the street, hearts, and levels that load from disk! Lots of new stuff in the game!",
+      "title_he": "כלב ברחוב, לבבות, ושלבים שנטענים מהדיסק!! המון פיתוחים חדשים למשחק!! ",
+      "teaser_en": "Mythus redrew Last Service and Cinder Yard, the levels now load from disk, a dog runs down the street, and there are hearts and energy to collect. A new demo is on the way.",
       "teaser_he": "Mythus צייר מחדש את Last Service ו־Cinder Yard, השלבים נטענים עכשיו מהדיסק, ברחוב רץ כלב, ויש לבבות ואנרגיה לאסוף. טעימה חדשה בדרך.",
       "banner": "fist2-dog-strike.png",
-      "banner_alt_en": "",
+      "banner_alt_en": "The fighter punching a dog running at him in the Iron Quay street",
       "banner_alt_he": "הלוחם מכה כלב שרץ אליו ברחוב של Iron Quay",
-      "banner_caption_en": "",
+      "banner_caption_en": "A dog in the street: hit it in time and it flies back.",
       "banner_caption_he": "כלב ברחוב: מכה בזמן, והוא עף אחורה.",
-      "draft": true
+      "en_source_hash": "93b8582dae611b4e"
     }
   ],
   "index_en_source_hash": "c2324c62c4e4a8f0"
