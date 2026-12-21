@@ -1,0 +1,45 @@
+<p class="mt-6 text-base text-sky-100/95 leading-relaxed">A busy two weeks. The last two levels got new art, the game now loads level by level from disk, and there's a dog running around in the street! Also: hearts, energy, and more fights in Iron Quay.</p>
+<div class="mt-8 space-y-4 text-sm md:text-[15px] text-sky-100/85 leading-relaxed">
+<h2 class="text-lg text-cyan-100">{icon:map}New Last Service and Cinder Yard</h2>
+<p>Mythus sent new art for the last two levels: the night train of Last Service and the brick warehouse of Cinder Yard. The layout is the same, so the ladders, roofs and enemies are where they were.</p>
+<p>While we were at it, we fixed something that had bothered me for a long time. A street in the game is built from several rooms, and every time you went from one room to the next, the picture jumped about 25 columns ahead. Now the next room starts one screen before the end of the previous one, and you can't see the switch happen:</p>
+<p>Same picture, same fighter position, down to the pixel. All that's left is a short pause of about ten frames while the next room is drawn.</p>
+</div>
+<figure class="mt-6">
+<div class="bg-black/70 rounded-xl border border-cyan-300/30 crt-frame p-2"><img src="{IMG}fist2-last-service-v2.png" alt="The new Last Service: a silver night train with blue windows and a red stripe along the carriages" class="w-full h-auto rounded-lg pixelated" loading="lazy"></div>
+<figcaption class="mt-2 text-xs text-cyan-200/60">Mythus's new Last Service.</figcaption>
+</figure>
+<figure class="mt-6">
+<div class="bg-black/70 rounded-xl border border-cyan-300/30 crt-frame p-2"><img src="{IMG}fist2-cinder-yard-v3.png" alt="The new Cinder Yard: a brick wall, lit windows and a red fence" class="w-full h-auto rounded-lg pixelated" loading="lazy"></div>
+<figcaption class="mt-2 text-xs text-cyan-200/60">The new Cinder Yard.</figcaption>
+</figure>
+<div class="mt-8 space-y-4 text-sm md:text-[15px] text-sky-100/85 leading-relaxed">
+<h2 class="text-lg text-cyan-100">{icon:disk}Levels load from disk</h2>
+<p>In the last post I wrote that the level memory had about 90 bytes left. With the new art there was no room left to move, so we took the step we'd been putting off: each level is now a file on the disk, loaded only when you reach it. Loading takes about half a second in the emulator, the screen is already black at that moment, and the music keeps playing.</p>
+<p>The loading is done by Krill's loader, the same one that brings up the title picture. What we gained: about 7K of free memory instead of less than 200 bytes. The price: the full game is now disk only, and it needs a real 1541 drive or True Drive Emulation.</p>
+<p>On the way, an old bug that had been hiding there came out: the game could freeze on entering a level, because switching the screen off during loading accidentally put one wrong bit back into the raster register. In the single-file version it never happened at the wrong moment. From disk it happened in level 3.</p>
+<h2 class="text-lg text-cyan-100 pt-2">{icon:fist}More action in Iron Quay</h2>
+<p>I felt that in the first level you walked too much without doing anything. So now it has 10 fighters in 9 fights, instead of 8 fighters in 5. In the first half of the level they come one at a time, so the start stays calm.</p>
+</div>
+<figure class="mt-6">
+<div class="bg-black/70 rounded-xl border border-cyan-300/30 crt-frame p-2"><img src="{IMG}fist2-items-heart.png" alt="A red heart floating at the top edge of the Iron Quay street, with the fighter walking towards it" class="w-full h-auto rounded-lg pixelated" loading="lazy"></div>
+<figcaption class="mt-2 text-xs text-cyan-200/60">A heart at the edge of the street: an extra life for whoever gets to it in time.</figcaption>
+</figure>
+<div class="mt-8 space-y-4 text-sm md:text-[15px] text-sky-100/85 leading-relaxed">
+<h2 class="text-lg text-cyan-100">{icon:eye}A dog in the street</h2>
+<p>Only fighters gets a bit boring, so now there's a dog too! Like in plenty of classic arcade games! It runs at you along the line you're standing on, goes past, and comes back once more from the other side.</p>
+<p>You can step up or down and it misses, or you can hit it: it flies back and disappears, and you get 100 points. If you do nothing, you get bitten and lose a quarter of your energy.</p>
+<p>Its code is based on the panther from the original Fist II, which we had switched off until now. The dog itself was drawn by Mythus, four frames of running. There are two dogs in Iron Quay, three in Last Service and four in Cinder Yard, each in a different colour. They only come between fights, never together with a fighter.</p>
+<h2 class="text-lg text-cyan-100 pt-2">{icon:star}Hearts and energy</h2>
+<p>Every level now has two things waiting to be collected. An energy can at the bottom edge of the street gives back half the meter, and a heart at the top edge gives an extra life. When you reach the spot, the item appears and the picture stops for a few seconds. Walk over and take it; if you don't make it within seven seconds, it blinks and disappears. Mythus drew these too.</p>
+</div>
+<figure class="mt-6">
+<div class="bg-black/70 rounded-xl border border-cyan-300/30 crt-frame p-2"><img src="{IMG}fist2-items-energy.png" alt="A green energy can with the letter E in the street, next to the fighter" class="w-full h-auto rounded-lg pixelated" loading="lazy"></div>
+<figcaption class="mt-2 text-xs text-cyan-200/60">The energy can: half a meter back.</figcaption>
+</figure>
+<div class="mt-8 space-y-4 text-sm md:text-[15px] text-sky-100/85 leading-relaxed">
+<h2 class="text-lg text-cyan-100">{icon:page}New credits</h2>
+<p>The credits at the end of the game got two new lines: Krill for the loader, and Nomistake of Delysid for testing. And my line got two new words: WITH AI. I write the game's code together with AI, and it matters to me that this is written there! And yes, I don't do the development alone but with artificial intelligence, and it matters to me that I work with it and that it does everything for me.</p>
+<h2 class="text-lg text-cyan-100 pt-2">{icon:clock}What's next</h2>
+<p>So far all of this has only been tested in the emulator. The next step is a test on a real C64 with a 1541 drive, and after that a new demo on itch.io with the dog, the hearts and the loading from disk. <br>And then the boss: he stays as he is, but in each level he'll fight in a different style. Lots more work on the way!</p>
+</div>
