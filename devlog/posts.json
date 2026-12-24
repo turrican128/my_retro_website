@@ -39,7 +39,10 @@
     "fist2-items-heart.png": "fist2-remake/out/items/heart.png (VICE capture, tools/items_live.py, main a555c00), 2026-12-21",
     "fist2-items-energy.png": "fist2-remake/out/items/energy.png (VICE capture, tools/items_live.py, main a555c00), 2026-12-21",
     "fist2-last-service-v2.png": "fist2-remake/docs/itch/art/stages-2026-12-16/2-last-service-960x600.png, scaled to 384x240",
-    "fist2-cinder-yard-v3.png": "fist2-remake/docs/itch/art/stages-2026-12-16/3-cinder-yard-960x600.png, scaled to 384x240"
+    "fist2-cinder-yard-v3.png": "fist2-remake/docs/itch/art/stages-2026-12-16/3-cinder-yard-960x600.png, scaled to 384x240",
+    "fist2-final-level-bar.png": "fist2-remake/out/guide/stage2_pair.png (VICE capture, disk build of main 39adc2a), 2026-12-23",
+    "fist2-final-the-boss.png": "fist2-remake/out/boss/the_boss.png (VICE capture, tools/boss_live.py), 2026-12-24",
+    "fist2-final-iron-quay.png": "fist2-remake/out/guide/stage1_fight.png (VICE capture, disk build of main 39adc2a), 2026-12-23"
   },
   "posts": [
     {
@@ -371,6 +374,22 @@
       "banner_caption_en": "A dog in the street: hit it in time and it flies back.",
       "banner_caption_he": "כלב ברחוב: מכה בזמן, והוא עף אחורה.",
       "en_source_hash": "93b8582dae611b4e"
+    },
+    {
+      "slug": "final-version",
+      "when": "2026-12-24T23:30:00+02:00",
+      "kicker": "FIST II REMASTER",
+      "kicker_short": "Fist II Remaster",
+      "title_en": "The final version!! FIST III comes out tomorrow!!!",
+      "title_he": "הגרסה הסופית!! מחר FIST III יוצא!!!",
+      "teaser_en": "The first levels got softened after I sat down and played, there's a meter that shows how far it is to the boss, a player's guide, and RC1 is with the testers. Tomorrow the game goes up on itch.io.",
+      "teaser_he": "השלבים הראשונים רוככו אחרי שישבתי לשחק, יש מד שמראה כמה נשאר עד הבוס, מדריך לשחקן, ו־RC1 אצל הבודקים. מחר המשחק עולה ל־itch.io.",
+      "banner": "fist2-final-level-bar.png",
+      "banner_alt_en": "Last Service: the fighter between two enemies by the night train, and at the top the LEVEL 2 meter with squares and the word BOSS",
+      "banner_alt_he": "Last Service: הלוחם בין שני אויבים ליד רכבת הלילה, ולמעלה המד LEVEL 2 עם ריבועים והמילה BOSS",
+      "banner_caption_en": "Last Service in the final version: two on one, and the meter at the top shows how far it is to the boss.",
+      "banner_caption_he": "Last Service בגרסה הסופית: שניים נגד אחד, והמד למעלה מראה כמה נשאר עד הבוס.",
+      "en_source_hash": "8cfd9b0e002d6f1b"
     }
   ],
   "index_en_source_hash": "c2324c62c4e4a8f0"
