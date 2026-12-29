@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>רמבו חוזר לקומודור 64: הסיפור של הקראק – 8bitretro.tech</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="assets/favicon/site.webmanifest">
+  <meta name="theme-color" content="#0b0014">
+  <meta name="description" content="Rambo: First Blood Part II +2HDG 101% יצא ב־CSDb תחת Mayday!. טריינר, שומר שיאים, שני באגים מ־1985 שתוקנו, תמונת שער שיוצאת לשוליים, קראקטרו ו־DirArt.">
+  <!-- Open Graph / Facebook / WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="8bitretro.tech">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://8bitretro.tech/rambo.html">
+  <meta property="og:title" content="רמבו חוזר לקומודור 64: הסיפור של הקראק | 8bitretro.tech">
+  <meta property="og:description" content="Rambo: First Blood Part II +2HDG 101% יצא ב־CSDb תחת Mayday!. טריינר, שומר שיאים, שני באגים מ־1985 שתוקנו, תמונת שער שיוצאת לשוליים, קראקטרו ו־DirArt.">
+  <meta property="og:image" content="https://8bitretro.tech/assets/images/og/releases.jpg">
+  <meta property="og:image:secure_url" content="https://8bitretro.tech/assets/images/og/releases.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rambo: First Blood Part II +2HDG 101% - Mayday!">
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="רמבו חוזר לקומודור 64: הסיפור של הקראק | 8bitretro.tech">
+  <meta name="twitter:description" content="Rambo: First Blood Part II +2HDG 101% יצא ב־CSDb תחת Mayday!. טריינר, שומר שיאים, שני באגים מ־1985 שתוקנו, תמונת שער שיוצאת לשוליים, קראקטרו ו־DirArt.">
+  <meta name="twitter:image" content="https://8bitretro.tech/assets/images/og/releases.jpg">
+  <link rel="alternate" hreflang="he" href="https://8bitretro.tech/rambo.html">
+  <link rel="alternate" hreflang="en" href="https://8bitretro.tech/en/rambo.html">
+
+  <!-- Tailwind CDN (site already uses this) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Retro pixel font -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <style>
+    @keyframes neonGradient {
+      0%   { background-position: 0% 50%; }
+      50%  { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .bg-animated {
+      background-size: 320% 320%;
+      animation: neonGradient 22s ease-in-out infinite;
+    }
+
+    .scanline-overlay::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image: repeating-linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.35),
+        rgba(0, 0, 0, 0.35) 1px,
+        transparent 1px,
+        transparent 3px
+      );
+      mix-blend-mode: soft-light;
+      opacity: 0.45;
+      z-index: 0;
+    }
+
+    /* small helper for neon buttons */
+    .neon-btn {
+      background: linear-gradient(90deg, rgba(0,255,243,0.06), rgba(255,45,210,0.04));
+      border: 1px solid rgba(0,255,243,0.12);
+      box-shadow: 0 0 18px rgba(0,255,243,0.06);
+    }
+    .neon-btn:hover {
+      box-shadow: 0 0 26px rgba(255,45,210,0.12);
+      border-color: rgba(255,45,210,0.14);
+    }
+
+    .crt-frame {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .crt-frame::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: repeating-linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.28),
+        rgba(0,0,0,0.28) 1px,
+        transparent 1px,
+        transparent 3px
+      );
+      mix-blend-mode: soft-light;
+      opacity: 0.35;
+      z-index: 2;
+    }
+
+    .crt-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at center,
+        rgba(0,255,243,0.08),
+        transparent 60%
+      );
+      z-index: 1;
+    }
+
+    .pixelated { image-rendering: pixelated; }
+  </style>
+
+  <script src="assets/js/global-player.js" defer></script>
+  <script src="assets/js/social-strip.js" defer></script>
+</head>
+<body class="min-h-screen text-sky-100 antialiased bg-animated bg-gradient-to-b from-purple-900 via-pink-700 to-black scanline-overlay text-right">
+  <!-- ניווט עליון ניאון -->
+  <header class="fixed inset-x-0 top-4 z-30 flex items-center justify-center">
+    <nav class="w-[min(1100px,96%)] flex flex-wrap items-center justify-between gap-y-2 px-4 py-3 rounded-xl bg-black/40 backdrop-blur border border-white/10 shadow-[0_12px_50px_rgba(0,0,0,0.7)]">
+      <!-- NAV LINKS FIRST (renders on the right in RTL with justify-between) -->
+      <ul class="flex items-center gap-2 text-xs">
+        <li>
+          <a href="index.html" class="whitespace-nowrap px-2 py-2 rounded-md text-cyan-200 hover:text-pink-300 hover:bg-white/10 transition transform hover:-translate-y-0.5 hover:scale-105">
+            דף הבית
+          </a>
+        </li>
+        <li>
+          <a href="about.html" class="whitespace-nowrap px-2 py-2 rounded-md text-cyan-200 hover:text-pink-300 hover:bg-white/10 transition transform hover:-translate-y-0.5 hover:scale-105">
+            עליי
+          </a>
+        </li>
+        <li>
+          <a href="projects.html" class="whitespace-nowrap px-2 py-2 rounded-md text-cyan-200 hover:text-pink-300 hover:bg-white/10 transition transform hover:-translate-y-0.5 hover:scale-105">
+            פרויקטים
+          </a>
+        </li>
+        <li>
+          <a href="releases.html" class="whitespace-nowrap px-2 py-2 rounded-md text-cyan-200 hover:text-pink-300 hover:bg-white/10 transition transform hover:-translate-y-0.5 hover:scale-105">
+            ריליסים
+          </a>
+        </li>
+        <li>
+          <a href="tools.html" class="whitespace-nowrap px-2 py-2 rounded-md text-cyan-200 hover:text-pink-300 hover:bg-white/10 transition transform hover:-translate-y-0.5 hover:scale-105">
+            כלים
+          </a>
+        </li>
+        <li>
+          <a href="kleiner82.html" class="whitespace-nowrap px-2 py-2 rounded-md text-cyan-200 hover:text-pink-300 hover:bg-white/10 transition transform hover:-translate-y-0.5 hover:scale-105">
+            Kleiner&#39;82
+          </a>
+        </li>
+        <li>
+          <a href="contacts.html" class="whitespace-nowrap px-2 py-2 rounded-md text-cyan-200 hover:text-pink-300 hover:bg-white/10 transition transform hover:-translate-y-0.5 hover:scale-105">
+            צור קשר
+          </a>
+        </li>
+        <li>
+          <a href="en/rambo.html" title="English" aria-label="Switch to English" class="shrink-0 px-2 py-1 rounded-md hover:bg-white/10 transition transform hover:-translate-y-0.5 hover:scale-110 inline-flex items-center">
+            <svg width="26" height="15" viewBox="0 0 30 18" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="image-rendering: pixelated; filter: drop-shadow(0 0 4px rgba(0,255,243,0.45));">
+              <rect width="30" height="18" fill="#012169"/>
+              <path d="M0 0 L30 18 M30 0 L0 18" stroke="#fff" stroke-width="3"/>
+              <path d="M0 0 L30 18 M30 0 L0 18" stroke="#C8102E" stroke-width="1.5"/>
+              <rect x="12" width="6" height="18" fill="#fff"/>
+              <rect y="6" width="30" height="6" fill="#fff"/>
+              <rect x="13.5" width="3" height="18" fill="#C8102E"/>
+              <rect y="7.5" width="30" height="3" fill="#C8102E"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+
+      <!-- LOGO BLOCK SECOND (renders on the left in RTL with justify-between) -->
+      <a href="https://8bitretro.tech" class="flex shrink-0 items-center gap-4 no-underline cursor-pointer">
+        <div class="w-16 h-12 flex items-center justify-center rounded-md bg-gradient-to-r from-pink-500/40 to-cyan-400/20 border border-white/30 shadow-[0_0_25px_rgba(255,45,210,0.6)]">
+          <span class="[font-family:'Press Start 2P',monospace] text-pink-300 text-xs uppercase tracking-[0.2em]">
+            RETRO
+          </span>
+        </div>
+        <div class="[font-family:'Press Start 2P',monospace] text-cyan-100 text-sm">
+          8bitretro.tech
+        </div>
+      </a>
+    </nav>
+  </header>
+
+  <main class="min-h-screen flex flex-col items-center pt-36 md:pt-28 pb-16">
+    <div class="pointer-events-none absolute -z-10 inset-0 flex justify-center">
+      <div class="w-[30rem] h-[30rem] rounded-full bg-pink-500/20 blur-[120px] translate-y-10"></div>
+    </div>
+
+    <div id="read-progress" aria-hidden="true" style="position:fixed;top:0;right:0;height:3px;width:0;z-index:60;background:linear-gradient(90deg,#00fff3,#ff2dd2);box-shadow:0 0 10px #ff2dd2"></div>
+    <script>
+      (function () {
+        var bar = document.getElementById('read-progress');
+        function upd() {
+          var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+          bar.style.width = (max > 0 ? Math.min(100, h.scrollTop / max * 100) : 0) + '%';
+        }
+        window.addEventListener('scroll', upd, { passive: true }); upd();
+      })();
+    </script>
+    <section class="w-[min(860px,94%)]" dir="rtl">
+      <a href="releases.html" class="inline-block mb-4 text-xs text-cyan-300 hover:text-pink-300 transition">&rarr; ריליסים</a>
+
+      <article class="text-right rounded-2xl p-6 md:p-8 bg-black/60 border border-cyan-400/20 shadow-[0_20px_60px_rgba(0,0,0,0.9)] backdrop-blur">
+        <p dir="ltr" class="text-right [font-family:'Press Start 2P',monospace] text-[9px] tracking-widest text-pink-300/90">RELEASE &middot; MAYDAY! &middot; C64 CRACK</p>
+        <h1 class="mt-4 text-2xl md:text-3xl text-cyan-200 font-bold">רמבו חוזר לקומודור 64: הסיפור של הקראק</h1>
+        <p dir="ltr" class="text-right mt-3 [font-family:'Press Start 2P',monospace] text-[10px] md:text-xs leading-relaxed text-pink-200">RAMBO: FIRST BLOOD PART II +2HDG 101%</p>
+        <p class="mt-2 text-xs text-cyan-200/60"><time datetime="2026-12-25">25 בדצמבר 2026</time> &middot; 5 דקות קריאה</p>
+
+        <figure class="mt-8">
+          <div class="bg-black/70 rounded-xl border border-cyan-300/30 shadow-[0_0_22px_rgba(0,255,243,0.18)] crt-frame p-2">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/rambo/rambo-card-still.png">
+              <img src="assets/images/rambo/rambo-card.gif" width="384" height="272" alt="רמבו על ה־C64: האינטרו של MAYDAY!, תמונת השער, הטריינר והמשחק" class="w-full h-auto rounded-lg pixelated" loading="eager" />
+            </picture>
+          </div>
+          <figcaption class="mt-2 text-xs text-cyan-200/60 leading-relaxed">מהאינטרו ועד המשחק. כל הפריימים צולמו מהדיסק שיצא.</figcaption>
+        </figure>
+
+    <style>
+      .devlog-body > p:not([class]), .devlog-body > ul:not([class]), .devlog-body > ol:not([class]),
+      .devlog-body > blockquote:not([class]), .devlog-body > h3:not([class]) {
+        margin-top: 1.25rem; font-size: 15px; line-height: 1.85; color: rgb(224 242 254 / .9);
+      }
+      @media (min-width: 768px) {
+        .devlog-body > p:not([class]), .devlog-body > ul:not([class]), .devlog-body > ol:not([class]),
+        .devlog-body > blockquote:not([class]) { font-size: 17px; }
+      }
+      .devlog-body > h2 { margin-top: 2rem; }
+      .devlog-body > h3:not([class]) { color: rgb(207 250 254); font-size: 1.125rem; margin-top: 1.75rem; }
+      .devlog-body ul:not([class]) { list-style: disc; padding-inline-start: 1.25rem; }
+      .devlog-body ol:not([class]) { list-style: decimal; padding-inline-start: 1.5rem; }
+      .devlog-body ul:not([class]) > li + li, .devlog-body ol:not([class]) > li + li { margin-top: .5rem; }
+      .devlog-body blockquote:not([class]) { border-inline-start: 3px solid rgb(244 114 182 / .6); padding-inline-start: 1rem; font-style: italic; }
+      .devlog-body a:not([class]) { color: rgb(103 232 249); text-decoration: underline; text-underline-offset: 3px; }
+      .devlog-body a:not([class]):hover { color: rgb(249 168 212); }
+      .devlog-body > p code:not([class]), .devlog-body > ul code:not([class]), .devlog-body > ol code:not([class]) { color: rgb(103 232 249); }
+      .devlog-body strong { color: #fff; }
+    </style>
+        <div class="devlog-body">
+<p class="mt-6 text-base text-sky-100/95 leading-relaxed">ב־25 בדצמבר 2026 שחררתי ב־CSDb את Rambo: First Blood Part II +2HDG 101%, תחת הדגל של <span dir="ltr">Mayday!</span>. ארבעה וחצי חודשים על משחק אחד של Ocean מ־1985. הנה מה שיש בפנים, ואיך זה נבנה.</p>
+<p class="mt-5 flex flex-wrap gap-3">
+  <a href="https://csdb.dk/release/?id=266922" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-md bg-gradient-to-r from-cyan-400/70 to-pink-400/70 text-black text-xs font-semibold hover:from-cyan-300 hover:to-pink-300 transition">לריליס ב־CSDb</a>
+</p>
+<div class="mt-8 space-y-4 text-[15px] md:text-[17px] text-sky-100/90 leading-[1.85]">
+<h2 class="flex items-center gap-3 text-xl md:text-2xl text-cyan-100 pt-4"><svg class="shrink-0 text-pink-300" width="18" height="18" viewBox="0 0 8 8" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" style="filter:drop-shadow(0 0 4px rgba(255,45,210,.55))"><rect x="3" y="0" width="2" height="2"/><rect x="0" y="3" width="2" height="2"/><rect x="3" y="3" width="2" height="2"/><rect x="6" y="3" width="2" height="2"/><rect x="3" y="6" width="2" height="2"/></svg>מקסטה לדיסק</h2>
+<p>הכול התחיל מקסטה מקורית של Ocean. קודם וידאנו שההקלטה נקייה. אחר כך פירקנו את הטוען של Ocean, מצאנו איפה המשחק באמת מתחיל (<span dir="ltr">$C006</span>), ומיפינו את הזיכרון.</p>
+<p>התוצאה: קובץ אחד על דיסק, 163 בלוקים. מקלידים LOAD, והמשחק עולה. בלי קסטה ובלי לחכות לה.</p>
+</div>
+<div class="mt-8 space-y-4 text-[15px] md:text-[17px] text-sky-100/90 leading-[1.85]">
+<h2 class="flex items-center gap-3 text-xl md:text-2xl text-cyan-100 pt-4"><svg class="shrink-0 text-pink-300" width="18" height="18" viewBox="0 0 8 8" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" style="filter:drop-shadow(0 0 4px rgba(255,45,210,.55))"><rect x="3" y="0" width="2" height="2"/><rect x="0" y="3" width="2" height="2"/><rect x="3" y="3" width="2" height="2"/><rect x="6" y="3" width="2" height="2"/><rect x="3" y="6" width="2" height="2"/></svg>טריינר <span dir="ltr">+2</span></h2>
+<p>לפני המשחק עולות שתי שאלות: אנרגיה ללא הגבלה? כל הנשקים? עונים Y או N, על כל אחת בנפרד.</p>
+<p>מאחורי כל שאלה יש בייט אחד בזיכרון: <span dir="ltr">$0C89</span> לאנרגיה ו־<span dir="ltr">$16FF</span> לנשקים. הטריינר כולו יושב ב־1,024 בייטים, ולא נשאר בו אפילו בייט אחד פנוי. הוא רץ מתוך זיכרון המסך של המשחק, מקום שהמשחק מנקה בעצמו ברגע שהוא מתחיל.</p>
+<p>ועוד דבר שכדאי לדעת: גם עם אנרגיה ללא הגבלה, מי שעולה למסוק לפני שסיים את המשימה מפסיד. ככה Ocean בנו את המשחק, וככה זה נשאר.</p>
+</div>
+<figure class="mt-6 md:w-[78%] mx-auto">
+<div class="bg-black/70 rounded-xl border border-cyan-300/30 crt-frame p-2"><img src="assets/images/rambo/rambo-trainer.png" width="384" height="272" alt="מסך הטריינר: UNLIMITED ENERGY YES, ALL WEAPONS YES, HISCORE SAVER NO" class="w-full h-auto rounded-lg pixelated" loading="lazy"></div>
+<figcaption class="mt-2 text-xs text-cyan-200/60">הטריינר, אחרי שלוש התשובות.</figcaption>
+</figure>
+<div class="mt-8 space-y-4 text-[15px] md:text-[17px] text-sky-100/90 leading-[1.85]">
+<h2 class="flex items-center gap-3 text-xl md:text-2xl text-cyan-100 pt-4"><svg class="shrink-0 text-pink-300" width="18" height="18" viewBox="0 0 8 8" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" style="filter:drop-shadow(0 0 4px rgba(255,45,210,.55))"><rect x="3" y="0" width="2" height="2"/><rect x="0" y="3" width="2" height="2"/><rect x="3" y="3" width="2" height="2"/><rect x="6" y="3" width="2" height="2"/><rect x="3" y="6" width="2" height="2"/></svg>שומר שיאים</h2>
+<p>בקסטה אי אפשר היה לשמור שיאים. בדיסק אפשר!! אחרי שמכניסים שם, טבלת 80 השיאים נשמרת לקובץ HISCORES, ובפעם הבאה היא נטענת חזרה.</p>
+<p>השומר בנוי על הקוד של TheRyk מ־<span dir="ltr">Mayday!</span>, ואת הגרסה של רמבו כתבתי מחדש בעצמי, שגרה אחרי שגרה.</p>
+<p>שני כללים שקבענו: על הדיסק כבר מחכה קובץ שיאים, כדי שחמשת הבלוקים שלו תמיד יהיו שמורים. ומי שמפעיל צ'יט לא מקבל את השאלה בכלל. שיא עם אנרגיה ללא הגבלה הוא לא שיא.</p>
+</div>
+<div class="mt-8 space-y-4 text-[15px] md:text-[17px] text-sky-100/90 leading-[1.85]">
+<h2 class="flex items-center gap-3 text-xl md:text-2xl text-cyan-100 pt-4"><svg class="shrink-0 text-pink-300" width="18" height="18" viewBox="0 0 8 8" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" style="filter:drop-shadow(0 0 4px rgba(255,45,210,.55))"><rect x="3" y="0" width="2" height="2"/><rect x="0" y="3" width="2" height="2"/><rect x="3" y="3" width="2" height="2"/><rect x="6" y="3" width="2" height="2"/><rect x="3" y="6" width="2" height="2"/></svg>שני באגים מ־1985</h2>
+<p>תוך כדי העבודה מצאנו שני באגים שיושבים במשחק המקורי כבר 41 שנה.</p>
+<p><strong>המקלע.</strong> מי שלוקח את המקלע מקבל 3,000 נקודות. אבל אם המפה גוללת באותו רגע, הספרה לא מצוירת על המסך. TheRyk שם לב לזה בבדיקות: הניקוד הראה 0100 במקום 3100. הנקודות היו בזיכרון, רק לא על המסך. עכשיו הספרה מצוירת תמיד.</p>
+<p><strong>מקום 80.</strong> מי שהשיא שלו נחת בדיוק במקום האחרון בטבלה לא קיבל מסך להכנסת שם, והשיא נרשם על שם של מישהו אחר. כשהשומר פעיל, גם מקום 80 מקבל עכשיו את ה־CONGRATULATIONS שלו.</p>
+</div>
+<figure class="mt-6 md:w-[78%] mx-auto">
+<div class="bg-black/70 rounded-xl border border-cyan-300/30 crt-frame p-2"><img src="assets/images/rambo/rambo-play.gif" width="384" height="272" alt="רמבו בג'ונגל, חיילים מסביב, ולמטה מד האנרגיה והניקוד" class="w-full h-auto rounded-lg pixelated" loading="lazy"></div>
+<figcaption class="mt-2 text-xs text-cyan-200/60">המשחק עצמו, מהדיסק.</figcaption>
+</figure>
+<div class="mt-8 space-y-4 text-[15px] md:text-[17px] text-sky-100/90 leading-[1.85]">
+<h2 class="flex items-center gap-3 text-xl md:text-2xl text-cyan-100 pt-4"><svg class="shrink-0 text-pink-300" width="18" height="18" viewBox="0 0 8 8" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" style="filter:drop-shadow(0 0 4px rgba(255,45,210,.55))"><rect x="3" y="0" width="2" height="2"/><rect x="0" y="3" width="2" height="2"/><rect x="3" y="3" width="2" height="2"/><rect x="6" y="3" width="2" height="2"/><rect x="3" y="6" width="2" height="2"/></svg>RESTORE, ומקש אחד שענה על הכול</h2>
+<p>הבודקים לא ויתרו. TheRyk לחץ על RESTORE בכל מקום אפשרי, ובחלק מהמקומות זה הפיל הכול. הפתרון: נעילה שתופסת את קו ה־NMI מהאינטרו ועד המשחק. המקש פשוט לא עושה כלום.</p>
+<p>אחר כך Thunder.Bird בדק על קומודור אמיתי, וגילה שלחיצה קלה אחת על Y עונה על כל השאלות בבת אחת. באמולטור זה לא קרה אף פעם. זה היה ריטוט של מקש אמיתי, והתיקון נכנס בדיוק בבייטים האחרונים שנשארו בטריינר.</p>
+<p>חמש גרסאות RC בחמישה ימים, עד שהגיע המייל עם הכותרת All Systems GO.</p>
+</div>
+<div class="mt-8 space-y-4 text-[15px] md:text-[17px] text-sky-100/90 leading-[1.85]">
+<h2 class="flex items-center gap-3 text-xl md:text-2xl text-cyan-100 pt-4"><svg class="shrink-0 text-pink-300" width="18" height="18" viewBox="0 0 8 8" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" style="filter:drop-shadow(0 0 4px rgba(255,45,210,.55))"><rect x="3" y="0" width="2" height="2"/><rect x="0" y="3" width="2" height="2"/><rect x="3" y="3" width="2" height="2"/><rect x="6" y="3" width="2" height="2"/><rect x="3" y="6" width="2" height="2"/></svg>תמונה שיוצאת מהמסך</h2>
+<p>לפני המשחק עולה תמונת השער של רמבו. ב־C64 תמונה היא ברוחב 320 פיקסלים. הרחבתי אותה ל־416, עם ציור גם בשני השוליים, מקום שהמחשב בכלל לא אמור לצייר בו.</p>
+<p>בשביל זה צריך לפתוח את השוליים בתזמון של מחזור שעון בודד, ולמלא אותם בספרייטים שמתחלפים תוך כדי ציור המסך. את המנוע הזה כתבתי בעצמי, בשישה פרקים: מייצוב רסטר ועד התמונה המלאה.</p>
+</div>
+<figure class="mt-6 md:w-[78%] mx-auto">
+<div class="bg-black/70 rounded-xl border border-cyan-300/30 crt-frame p-2"><img src="assets/images/rambo/rambo-picture.png" width="384" height="272" alt="תמונת השער של רמבו, עם ציור שממשיך לתוך השוליים הצהובים" class="w-full h-auto rounded-lg pixelated" loading="lazy"></div>
+<figcaption class="mt-2 text-xs text-cyan-200/60">תמונת השער. שימו לב שהציור ממשיך גם מחוץ לאזור המסך הרגיל.</figcaption>
+</figure>
+<div class="mt-8 space-y-4 text-[15px] md:text-[17px] text-sky-100/90 leading-[1.85]">
+<h2 class="flex items-center gap-3 text-xl md:text-2xl text-cyan-100 pt-4"><svg class="shrink-0 text-pink-300" width="18" height="18" viewBox="0 0 8 8" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" style="filter:drop-shadow(0 0 4px rgba(255,45,210,.55))"><rect x="3" y="0" width="2" height="2"/><rect x="0" y="3" width="2" height="2"/><rect x="3" y="3" width="2" height="2"/><rect x="6" y="3" width="2" height="2"/><rect x="3" y="6" width="2" height="2"/></svg>הקראקטרו</h2>
+<p>כל ריליס צריך אינטרו. שני לוגואים של <span dir="ltr">MAYDAY!</span> שציירתי ב־Pixcen, עם רצועות שנמשכות לתוך השוליים, פסי רסטר ביניהם, וסקרולר עם הקרדיטים והדרישות שלום. המוזיקה: F/L 7 של Narciso מ־1989.</p>
+<p>הבסיס הוא אינטרו של Ikari + Talent מ־1990. פירקנו אותו, הוכחנו שהגרסה המשוחזרת זהה למקור בייט לבייט, ורק אז כתבתי אותו מחדש בסגנון שלי.</p>
+</div>
+<figure class="mt-6 md:w-[78%] mx-auto">
+<div class="bg-black/70 rounded-xl border border-cyan-300/30 crt-frame p-2"><img src="assets/images/rambo/rambo-intro.gif" width="384" height="272" alt="האינטרו: שני לוגואים של MAYDAY!, פסי רסטר וסקרולר ביניהם" class="w-full h-auto rounded-lg pixelated" loading="lazy"></div>
+<figcaption class="mt-2 text-xs text-cyan-200/60">האינטרו של <span dir="ltr">MAYDAY!</span>.</figcaption>
+</figure>
+<div class="mt-8 space-y-4 text-[15px] md:text-[17px] text-sky-100/90 leading-[1.85]">
+<h2 class="flex items-center gap-3 text-xl md:text-2xl text-cyan-100 pt-4"><svg class="shrink-0 text-pink-300" width="18" height="18" viewBox="0 0 8 8" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" style="filter:drop-shadow(0 0 4px rgba(255,45,210,.55))"><rect x="3" y="0" width="2" height="2"/><rect x="0" y="3" width="2" height="2"/><rect x="3" y="3" width="2" height="2"/><rect x="6" y="3" width="2" height="2"/><rect x="3" y="6" width="2" height="2"/></svg>גם הספרייה של הדיסק</h2>
+<p>מי שמקליד <span dir="ltr">LOAD"$",8</span> מקבל ציור. Logiker צייר את רמבו בתווי PETSCII, ישר בתוך רשימת הקבצים. את הציור הכנסנו לדיסק עם <a href="tools.html">txt2dirart</a>, כלי שכתבתי בדיוק בשביל זה.</p>
+</div>
+<figure class="mt-6 md:w-[78%] mx-auto">
+<div class="bg-black/70 rounded-xl border border-cyan-300/30 crt-frame p-2"><img src="assets/images/rambo/rambo-dir.png" width="384" height="272" alt="ספריית הדיסק: דיוקן של רמבו מתווי PETSCII, ומתחתיו הקובץ RAMBO II+2 [MYD]" class="w-full h-auto rounded-lg pixelated" loading="lazy"></div>
+<figcaption class="mt-2 text-xs text-cyan-200/60">DirArt של Logiker.</figcaption>
+</figure>
+<div class="mt-8 space-y-4 text-[15px] md:text-[17px] text-sky-100/90 leading-[1.85]">
+<h2 class="flex items-center gap-3 text-xl md:text-2xl text-cyan-100 pt-4"><svg class="shrink-0 text-pink-300" width="18" height="18" viewBox="0 0 8 8" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" style="filter:drop-shadow(0 0 4px rgba(255,45,210,.55))"><rect x="3" y="0" width="2" height="2"/><rect x="0" y="3" width="2" height="2"/><rect x="3" y="3" width="2" height="2"/><rect x="6" y="3" width="2" height="2"/><rect x="3" y="6" width="2" height="2"/></svg>איך עבדנו</h2>
+<p>את הקוד שבריליס כתבתי בעצמי, עם הידיים על המקלדת. Claude Code עזר בניתוח, בדיבוג ובבדיקות. לפני כל גרסה רצו על הדיסק יותר מ־200 בדיקות אוטומטיות, מהאינטרו ועד המשחק.</p>
+<p>ובסוף, קומודור אמיתי. שם התגלה מה שאף בדיקה אוטומטית לא תפסה.</p>
+</div>
+<div class="mt-8 space-y-4 text-[15px] md:text-[17px] text-sky-100/90 leading-[1.85]">
+<h2 class="flex items-center gap-3 text-xl md:text-2xl text-cyan-100 pt-4"><svg class="shrink-0 text-pink-300" width="18" height="18" viewBox="0 0 8 8" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" style="filter:drop-shadow(0 0 4px rgba(255,45,210,.55))"><rect x="3" y="0" width="2" height="2"/><rect x="0" y="3" width="2" height="2"/><rect x="3" y="3" width="2" height="2"/><rect x="6" y="3" width="2" height="2"/><rect x="3" y="6" width="2" height="2"/></svg>תודות</h2>
+<p>ל־TheRyk על העזרה, על ציד הבאגים, על שומר השיאים ועל הבדיקות. ל־Thunder.Bird על הבדיקות על חומרה אמיתית. ל־Logiker על ה־DirArt. ול־<span dir="ltr">Mayday!</span>, שקיבלו אותי למשפחה!!</p>
+</div>
+        </div>
+
+        <div class="mt-10 pt-6 border-t border-white/10 flex flex-wrap gap-3 justify-between">
+          <a href="https://csdb.dk/release/?id=266922" target="_blank" rel="noopener noreferrer" class="text-xs px-3 py-2 rounded-lg neon-btn text-cyan-300 hover:text-pink-300 transition">לריליס ב־CSDb</a>
+          <a href="releases.html" class="text-xs px-3 py-2 rounded-lg neon-btn text-cyan-300 hover:text-pink-300 transition">כל הריליסים</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <div class="pointer-events-none fixed inset-x-0 bottom-0 h-36 opacity-70">
+    <svg class="w-full h-full" preserveAspectRatio="none" viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="g1" x1="0" x2="1">
+          <stop offset="0" stop-color="#ff2dd2" stop-opacity="0.15"/>
+          <stop offset="1" stop-color="#00fff3" stop-opacity="0.15"/>
+        </linearGradient>
+      </defs>
+      <rect width="1440" height="120" fill="url(#g1)" />
+      <g stroke="#00fff3" stroke-opacity="0.25" stroke-width="1">
+        <path d="M0 90 C200 60 400 52 720 52 C1040 52 1240 60 1440 90" fill="none"/>
+      </g>
+    </svg>
+  </div>
+</body>
+</html>
